@@ -87,8 +87,13 @@ function renderGames(games) {
   const fragment = document.createDocumentFragment();
 
   for (const game of games) {
-    const card = document.createElement("article");
+    const card = document.createElement(game.bggId ? "a" : "article");
     card.className = "game-card";
+    if (game.bggId) {
+      card.href = `https://boardgamegeek.com/boardgame/${game.bggId}`;
+      card.target = "_blank";
+      card.rel = "noopener noreferrer";
+    }
 
     const icon = document.createElement("span");
     icon.className = "game-icon";

@@ -421,6 +421,11 @@ kbd {
   transition: border-color 150ms ease, transform 150ms ease, background 150ms ease;
 }
 
+.game-card[href] {
+  color: inherit;
+  text-decoration: none;
+}
+
 .game-card:hover {
   transform: translateY(-1px);
   border-color: var(--subtle);
