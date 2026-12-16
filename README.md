@@ -17,18 +17,12 @@ The page and account filters calculate their game totals directly from `games.js
 Edit `games.js` and add an object to the `games` array for the relevant account:
 
 ```js
-{ "icon": "🎲", "name": "Game title" }
+{ "icon": "🎲", "name": "Game title", "bggId": "123456" }
 ```
 
-`icon` is the emoji displayed on the card. `name` is the game title without the emoji; the page uses it for display, search, and filtering. To keep titles alphabetized by their main words, move any leading article to the end after a comma, such as `"The Loop"` → `"Loop, The"`. Search still matches the original title with its article at the beginning, and results are sorted alphabetically by the displayed title.
+`icon` is the emoji displayed on the card. `name` is the game title without the emoji; the page uses it for display, search, and filtering. `bggId` is the BoardGameGeek game ID from its URL (the number after `/boardgame/`). Include it as a string to link the card directly to that game on BoardGameGeek. If a game has no BGG page, omit `bggId` and its card will not be linked.
 
-When a matching item is present in `collection.xml`, the game record also has a `bggId`. Its card links directly to that BoardGameGeek page and opens it in a new tab.
-
-## BoardGameGeek collection data
-
-Download the collection XML using this URL and save it in the project root as `collection.xml`. Replace `lorem-ipsum` with the corresponding BoardGameGeek username:
-
-`https://boardgamegeek.com/xmlapi2/collection?username=lorem-ipsum&subtype=boardgame&excludesubtype=boardgameexpansion&stats=1&own=1`
+To keep titles alphabetized by their main words, move any leading article to the end after a comma, such as `"The Loop"` → `"Loop, The"`. Search still matches the original title with its article at the beginning, and results are sorted alphabetically by the displayed title.
 
 ## Theme and footer date
 
