@@ -583,7 +583,7 @@ a:focus-visible {
   }
 
   .intro-copy {
-    font-size: 14px;
+    font-size: 16px;
   }
 
   .eyebrow {
@@ -591,11 +591,11 @@ a:focus-visible {
   }
 
   .catalog-summary {
-    font-size: 13px;
+    font-size: 15px;
   }
 
   .catalog-summary strong {
-    font-size: 14px;
+    font-size: 16px;
   }
 
   .catalog {
@@ -625,11 +625,11 @@ a:focus-visible {
   }
 
   .account-chip {
-    font-size: 13px;
+    font-size: 15px;
   }
 
   .account-count {
-    font-size: 11px;
+    font-size: 13px;
   }
 
   .alphabet-heading > span {
@@ -655,7 +655,7 @@ a:focus-visible {
   }
 
   .game-account {
-    font-size: 12px;
+    font-size: 14px;
   }
 
   .empty-state {
@@ -663,11 +663,11 @@ a:focus-visible {
   }
 
   .site-footer p {
-    font-size: 12px;
+    font-size: 14px;
   }
 
   .site-footer .footer-note {
-    font-size: 11px;
+    font-size: 12px;
   }
 
   .game-list {
