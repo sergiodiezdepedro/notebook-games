@@ -41,16 +41,33 @@ function getVisibleGames() {
 }
 
 function renderAccounts() {
-  const names = ["Todas", ...window.GAME_CATALOG.map((account) => account.name)];
+  const total = window.GAME_CATALOG.reduce((sum, account) => sum + account.games.length, 0);
+  const filters = [
+    { name: "Todas", label: "Todas", count: total },
+    ...window.GAME_CATALOG.map((account) => ({
+      name: account.name,
+      label: account.name,
+      count: account.games.length,
+    })),
+  ];
+
   accountFilters.replaceChildren(
-    ...names.map((name) => {
+    ...filters.map((filter) => {
       const button = document.createElement("button");
       button.className = "account-chip";
       button.type = "button";
-      button.textContent = name;
-      button.setAttribute("aria-pressed", String(name === activeAccount));
+      button.setAttribute("aria-label", `${filter.label}: ${filter.count} juegos`);
+      button.setAttribute("aria-pressed", String(filter.name === activeAccount));
+
+      const label = document.createElement("span");
+      label.textContent = filter.label;
+      const count = document.createElement("span");
+      count.className = "account-count";
+      count.textContent = filter.count;
+      button.append(label, count);
+
       button.addEventListener("click", () => {
-        activeAccount = name;
+        activeAccount = filter.name;
         render();
       });
       return button;

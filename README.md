@@ -10,6 +10,8 @@ Static game catalog with search, alphabetical filters, and account selection. No
 - `games.js`: catalog data displayed on the page.
 - `favicon.svg`: browser tab icon.
 
+The page and account filters calculate their game totals directly from `games.js` when loaded.
+
 ## Adding a game
 
 Edit `games.js` and add an object to the `games` array for the relevant account:
