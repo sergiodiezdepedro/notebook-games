@@ -454,6 +454,10 @@ kbd {
   font-weight: 500;
 }
 
+.game-account[hidden] {
+  display: none;
+}
+
 .empty-state {
   padding: 38px 12px;
   color: var(--muted);

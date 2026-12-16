@@ -102,7 +102,8 @@ function renderGames(games) {
 
     const account = document.createElement("span");
     account.className = "game-account";
-    account.textContent = game.account;
+    account.textContent = game.account === "Google Chrome" ? "Chrome" : game.account;
+    account.hidden = activeAccount !== "Todas";
 
     text.append(name, account);
     card.append(icon, text);
