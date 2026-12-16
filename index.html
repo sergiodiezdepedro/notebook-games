@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#11131a">
+    <meta name="description" content="Catálogo de juegos de mesa disponibles en Gemini Notebook, con búsqueda y filtros.">
+    <title>Juegos en Notebook</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+    <script src="games.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="Juegos en Notebook, inicio">
+        <span class="brand-mark" aria-hidden="true">✦</span>
+        <span>Juegos <span class="brand-muted">en Notebook</span></span>
+      </a>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Cambiar a modo claro">
+        <span class="theme-icon" aria-hidden="true">☀</span>
+        <span class="theme-label">Modo claro</span>
+      </button>
+    </header>
+
+    <main>
+      <section class="intro" aria-labelledby="page-title">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> Tu biblioteca de mesa</p>
+        <h1 id="page-title">Juegos en <span>Notebook</span></h1>
+        <p class="intro-copy">Reglamentos, guías y referencias, siempre a mano.</p>
+        <div class="catalog-summary" aria-live="polite">
+          <strong id="total-count">—</strong>
+          <span>juegos</span>
+          <span class="summary-divider" aria-hidden="true"></span>
+          <strong id="account-count">—</strong>
+          <span>cuentas</span>
+        </div>
+      </section>
+
+      <section class="catalog" aria-label="Catálogo de juegos">
+        <div class="catalog-tools">
+          <label class="search-box" for="search-input">
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <circle cx="10.8" cy="10.8" r="6.8"></circle>
+              <path d="m16 16 4.3 4.3"></path>
+            </svg>
+            <input id="search-input" type="search" placeholder="Buscar un juego..." autocomplete="off">
+            <kbd>/</kbd>
+          </label>
+          <button class="clear-button" id="clear-filters" type="button">Limpiar filtros</button>
+        </div>
+
+        <div class="filter-section">
+          <h2 class="filter-heading">Cuenta</h2>
+          <div class="account-filters" id="account-filters" aria-label="Filtrar por cuenta"></div>
+        </div>
+
+        <div class="filter-section alphabet-section">
+          <div class="alphabet-heading">
+            <h2 class="filter-heading">Explorar por letra</h2>
+            <span id="active-filter-label">Todas</span>
+          </div>
+          <nav class="alphabet" id="alphabet" aria-label="Filtrar por inicial"></nav>
+        </div>
+
+        <div class="results-heading">
+          <h2>Biblioteca</h2>
+          <p id="results-count" aria-live="polite"></p>
+        </div>
+        <div class="game-list" id="game-list"></div>
+        <p class="empty-state" id="empty-state" hidden>
+          <span aria-hidden="true">⌕</span>
+          No hay juegos que coincidan. Prueba otra búsqueda o filtro.
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p id="generated-date"></p>
+    </footer>
+
+    <button class="back-to-top" id="back-to-top" type="button" aria-label="Volver al comienzo" title="Volver al comienzo">
+      <svg aria-hidden="true" viewBox="0 0 24 24">
+        <path d="m6 14 6-6 6 6"></path>
+      </svg>
+    </button>
+  </body>
+</html>
