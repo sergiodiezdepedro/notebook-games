@@ -583,7 +583,19 @@ a:focus-visible {
   }
 
   .intro-copy {
+    font-size: 14px;
+  }
+
+  .eyebrow {
+    font-size: 12px;
+  }
+
+  .catalog-summary {
     font-size: 13px;
+  }
+
+  .catalog-summary strong {
+    font-size: 14px;
   }
 
   .catalog {
@@ -597,7 +609,31 @@ a:focus-visible {
 
   .clear-button {
     padding: 0 7px;
-    font-size: 10px;
+    font-size: 12px;
+  }
+
+  .search-box input {
+    font-size: 15px;
+  }
+
+  .search-box kbd {
+    display: none;
+  }
+
+  .filter-heading {
+    font-size: 11px;
+  }
+
+  .account-chip {
+    font-size: 13px;
+  }
+
+  .account-count {
+    font-size: 11px;
+  }
+
+  .alphabet-heading > span {
+    font-size: 12px;
   }
 
   .alphabet {
@@ -607,6 +643,31 @@ a:focus-visible {
 
   .letter-button {
     height: 34px;
+    font-size: 13px;
+  }
+
+  .results-heading p {
+    font-size: 12px;
+  }
+
+  .game-name {
+    font-size: 14px;
+  }
+
+  .game-account {
+    font-size: 12px;
+  }
+
+  .empty-state {
+    font-size: 14px;
+  }
+
+  .site-footer p {
+    font-size: 12px;
+  }
+
+  .site-footer .footer-note {
+    font-size: 11px;
   }
 
   .game-list {
