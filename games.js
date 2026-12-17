@@ -48,9 +48,14 @@ window.GAME_CATALOG = [
         bggId: "257499",
       },
       {
+        icon: "🐙",
+        name: "Arkham Horror LCG. Fuentes sobre Expansiones",
+        bggId: "359609",
+      },
+      {
         icon: "🃏",
         name: "Arkham Horror LCG",
-        bggId: "205637",
+        bggId: "359609",
       },
       {
         icon: "🏗️",
@@ -171,11 +176,6 @@ window.GAME_CATALOG = [
         icon: "🕷️",
         name: "Everdell, Mistwood + Otras expansiones",
         bggId: "199792",
-      },
-      {
-        icon: "🃏",
-        name: "Expansiones Arkham Horror LCG. Guía y Catálogo",
-        bggId: "205637",
       },
       {
         icon: "🎲",
@@ -637,6 +637,76 @@ window.GAME_CATALOG = [
         name: "Yo, Napoleón",
         bggId: "351876",
       },
+      {
+        icon: "📅",
+        name: "Viernes",
+        bggId: "43570",
+      },
+      {
+        icon: "🍣",
+        name: "Sushi Go!",
+        bggId: "88800",
+      },
+      {
+        icon: "🔴",
+        name: "Pocket Mars",
+        bggId: "223779",
+      },
+      {
+        icon: "🫈",
+        name: "Horrified",
+        bggId: "282524",
+      },
+      {
+        icon: "☕️",
+        name: "Café",
+        bggId: "284936",
+      },
+      {
+        icon: "🫅🏼",
+        name: "Regicide",
+        bggId: "307002",
+      },
+      {
+        icon: "☀️",
+        name: "Tormenta solar/Solar Storm",
+        bggId: "274037",
+      },
+      {
+        icon: "🏝️",
+        name: "Tranquilidad",
+        bggId: "198530",
+      },
+      {
+        icon: "🧛🏻‍♂️",
+        name: "Deckula!",
+        bggId: "343745",
+      },
+      {
+        icon: "🃏",
+        name: "Por Northwood",
+        bggId: "334590",
+      },
+      {
+        icon: "🧥",
+        name: "Resistid",
+        bggId: "352697",
+      },
+      {
+        icon: "🧙🏼",
+        name: "Brujería",
+        bggId: "383499",
+      },
+      {
+        icon: "🧝🏻‍♂️",
+        name: "Harmony",
+        bggId: "417599",
+      },
+      {
+        icon: "🪼",
+        name: "Last Lighthouse, The",
+        bggId: "378117",
+      },
     ],
   },
   {
@@ -811,6 +881,71 @@ window.GAME_CATALOG = [
         icon: "🐲",
         name: "Volfyirion",
         bggId: "258074",
+      },
+      {
+        icon: "🦠",
+        name: "After the Virus",
+        bggId: "232361",
+      },
+      {
+        icon: "🐤",
+        name: "CuBirds",
+        bggId: "245476",
+      },
+      {
+        icon: "🌔",
+        name: "Moon",
+        bggId: "276161",
+      },
+      {
+        icon: "🏰",
+        name: "Ragemore",
+        bggId: "217466",
+      },
+      {
+        icon: "🗡️",
+        name: "Roll & Raid",
+        bggId: "311465",
+      },
+      {
+        icon: "🇨🇳",
+        name: "expediciones Ming, Las",
+        bggId: "301030",
+      },
+      {
+        icon: "📙",
+        name: "Codex Naturalis",
+        bggId: "314503",
+      },
+      {
+        icon: "🐰",
+        name: "Eila y el brillo misterioso",
+        bggId: "293207",
+      },
+      {
+        icon: "🛡️",
+        name: "Galdor's Grip",
+        bggId: "323446",
+      },
+      {
+        icon: "🏮",
+        name: "Beacon Patrol",
+        bggId: "362976",
+      },
+      {
+        icon: "🥫",
+        name: "Conservas",
+        bggId: "402024",
+      },
+      {
+        icon: "🏔️",
+        name: "Strange World Above the Clouds",
+        bggId: "425560",
+      },
+      {
+        icon: "🇯🇵",
+        name: "Onoda",
+        bggId: "426355",
       },
     ],
   },
