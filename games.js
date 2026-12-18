@@ -707,6 +707,11 @@ window.GAME_CATALOG = [
         name: "Last Lighthouse, The",
         bggId: "378117",
       },
+      {
+        icon: "🏠",
+        name: "Welcome to... Edición Coleccionista",
+        bggId: "392449",
+      },
     ],
   },
   {
@@ -946,6 +951,11 @@ window.GAME_CATALOG = [
         icon: "🇯🇵",
         name: "Onoda",
         bggId: "426355",
+      },
+      {
+        icon: "🪖",
+        name: "D-Day Playa de Omaha",
+        bggId: "29603",
       },
     ],
   },
