@@ -712,6 +712,11 @@ window.GAME_CATALOG = [
         name: "Welcome to... Edición Coleccionista",
         bggId: "392449",
       },
+      {
+        icon: "👻",
+        name: "Ghost Stories",
+        bggId: "37046",
+      },
     ],
   },
   {
