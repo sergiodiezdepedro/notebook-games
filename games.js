@@ -962,6 +962,11 @@ window.GAME_CATALOG = [
         name: "D-Day Playa de Omaha",
         bggId: "29603",
       },
+      {
+        icon: "🔬",
+        name: "Algae Inc.",
+        bggId: "403683",
+      },
     ],
   },
 ];
