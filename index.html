@@ -17,10 +17,16 @@
         <span class="brand-mark" aria-hidden="true">✦</span>
         <span>Juegos <span class="brand-muted">en Notebook</span></span>
       </a>
-      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Cambiar a modo claro">
-        <span class="theme-icon" aria-hidden="true">☀</span>
-        <span class="theme-label">Modo claro</span>
-      </button>
+      <div class="theme-toggle" role="group" aria-label="Tema de color">
+        <button class="theme-option" type="button" data-theme-option="light" aria-pressed="false">
+          <span class="theme-icon" aria-hidden="true">☀</span>
+          <span class="theme-label">Light</span>
+        </button>
+        <button class="theme-option" type="button" data-theme-option="dark" aria-pressed="true">
+          <span class="theme-icon" aria-hidden="true">☾</span>
+          <span class="theme-label">Dark</span>
+        </button>
+      </div>
     </header>
 
     <main>

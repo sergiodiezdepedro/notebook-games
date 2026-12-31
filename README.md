@@ -26,6 +26,6 @@ To keep titles alphabetized by their main words, move any leading article to the
 
 ## Theme and footer date
 
-The page opens in dark mode, and the selected theme preference is saved in the browser.
+The page opens in dark mode. Use the Light/Dark selector in the header to change themes; the selected preference is saved in the browser.
 
 The footer displays “Page generated on” followed by the full date in Spanish. The date is calculated when the page loads, so it updates automatically on future visits.

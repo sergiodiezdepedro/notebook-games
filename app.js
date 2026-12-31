@@ -148,13 +148,9 @@ function render() {
 function setTheme(theme) {
   document.documentElement.dataset.theme = theme;
   localStorage.setItem("games-theme", theme);
-  const isDark = theme === "dark";
-  document.querySelector("#theme-toggle").setAttribute(
-    "aria-label",
-    isDark ? "Cambiar a modo claro" : "Cambiar a modo oscuro",
-  );
-  document.querySelector(".theme-label").textContent = isDark ? "Modo claro" : "Modo oscuro";
-  document.querySelector(".theme-icon").textContent = isDark ? "☀" : "☾";
+  document.querySelectorAll(".theme-option").forEach((button) => {
+    button.setAttribute("aria-pressed", String(button.dataset.themeOption === theme));
+  });
 }
 
 document.querySelector("#total-count").textContent = window.GAME_CATALOG
@@ -171,9 +167,8 @@ document.querySelector("#clear-filters").addEventListener("click", () => {
   render();
   searchInput.focus();
 });
-document.querySelector("#theme-toggle").addEventListener("click", () => {
-  const currentTheme = document.documentElement.dataset.theme;
-  setTheme(currentTheme === "dark" ? "light" : "dark");
+document.querySelectorAll(".theme-option").forEach((button) => {
+  button.addEventListener("click", () => setTheme(button.dataset.themeOption));
 });
 document.querySelector("#back-to-top").addEventListener("click", () => {
   window.scrollTo({ top: 0, behavior: "smooth" });
